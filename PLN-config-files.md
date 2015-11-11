@@ -9,6 +9,7 @@ LOCKSS-O-Matic writes out the configuration files used by a Private LOCKSS Netwo
 			/properties
 				lockss.xml
 			/plugins
+				pluginManifest.html
 				pluginfoo.jar
 				pluginbar.jar
 			/titledbs
@@ -20,17 +21,20 @@ LOCKSS-O-Matic writes out the configuration files used by a Private LOCKSS Netwo
 						titledb_3.xml
 					/content_provider3
 			/manifests
-				/content_provider1
-				/content_provider2
-					au_1.html
-					au_2.html
-					au_3.html
-					au_4.html
-					au_5.html
-				/content_provider3
-			/content_owner2
-			/content_owner3
+				/content_owner1
+				/content_owner2
+					/content_provider1
+					/content_provider2
+						au_1.html
+						au_2.html
+						au_3.html
+						au_4.html
+						au_5.html
+					/content_provider3
+				/content_owner2
+				/content_owner3
 		/pln3
 ```
 
-Each PLN’s top-level folder will have an .htaccess file blocking all IPs other than those of LOCKSS boxes in that network.
+Each PLN’s top-level folder will have an .htaccess file blocking all IPs other
+than those of LOCKSS boxes in that network.
